@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌍 AI Language Translator</h1>
+
+    <textarea id="text" placeholder="Enter text here"></textarea>
+
+    <div class="languages">
+        <select id="source">
+            <option value="en">English</option>
+            <option value="ta">Tamil</option>
+            <option value="hi">Hindi</option>
+        </select>
+
+        <span>➡️</span>
+
+        <select id="target">
+            <option value="ta">Tamil</option>
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+        </select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <h3>Translated Text</h3>
+    <textarea id="result" readonly></textarea>
+
+    <script src="script.js"></script>
+
+</div>
+
+</body>
+</html>
